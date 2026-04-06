@@ -1,4 +1,4 @@
-/*estilos globales*/
+/* Estilos globales */
 * {
   margin: 0;
   padding: 0;
@@ -6,7 +6,7 @@
   font-family: Arial, sans-serif;
 }
 
-/* FONDO GENERAL */
+/* Fondo de la página */
 body {
   background-color: #0f172a;
   display: flex;
@@ -14,7 +14,7 @@ body {
   padding: 20px;
 }
 
-/* CONTENEDOR GENERAL */
+/* Contenedor principal */
 .container {
   width: 80%;
   border: 3px solid #cbd5f5;
@@ -23,7 +23,7 @@ body {
   background: #1e293b;
 }
 
-/* HEADER */
+/* Estilos del header */
 header {
   background: #94a3b8;
   padding: 20px;
@@ -31,7 +31,7 @@ header {
   font-weight: bold;
 }
 
-/* NAVBAR */
+/* Barra de navegación */
 nav {
   background: #64748b;
   padding: 15px;
@@ -40,14 +40,14 @@ nav {
   font-weight: bold;
 }
 
-/* CONTENIDO CENTRAL */
+/* Contenido principal */
 .content {
   display: flex;
   padding: 10px;
   gap: 10px;
 }
 
-/* SECTION */
+/* Sección principal */
 section {
   flex: 3;
   background: #94a3b8;
@@ -56,7 +56,7 @@ section {
   text-align: center;
 }
 
-/* ASIDE (MENÚ LATERAL) */
+/* Barra lateral */
 aside {
   flex: 1;
   background: #cbd5f5;
@@ -65,7 +65,7 @@ aside {
   text-align: center;
 }
 
-/* FOOTER */
+/* Pie de página */
 footer {
   background: #64748b;
   padding: 15px;
